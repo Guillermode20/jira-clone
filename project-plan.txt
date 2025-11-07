@@ -1,0 +1,11 @@
+Jira Clone Project Plan
+
+Frontend: React
+Backend: C# 
+DB: SQLite 
+
+Core features:
+- Auth
+    - Admin, developer, tester, viewer for now
+- Multiple kanban boards
+- Basic issue workflow 
